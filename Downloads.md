@@ -1,4 +1,4 @@
-Welcome to the trial releases and downloads of Zerocode Samurai!
+Welcome to the trial releases and downloadables page of Zerocode Samurai!
 
 
 ***
