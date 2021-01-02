@@ -1,9 +1,7 @@
-Welcome to the trial releases and downloadables page of Zerocode Samurai!
 
-
-***
-Latest Trial Release(Offline Activation)
+Latest Release(Offline Trial Activation)
 ===
+
 #### Studio
 
 | Download links (v 2020.12.31) | 
@@ -15,7 +13,7 @@ Latest Trial Release(Offline Activation)
 Release Notes:
 + README preview or web-view available in Studio
 
-Older Releases
+_Earlier Releases_
 ===
 
 #### Studio
