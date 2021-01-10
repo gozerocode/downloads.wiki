@@ -32,11 +32,11 @@ Release Notes:
 
 | Download links (v 2020.12.24) | 
 | ------------- |
-| [Windows](?key=STUDIO-D92C-4F22-909A-8B51A934F7993)       | 
-| [Mac OS](?key=STUDIO-D92C-4F22-909A-8B51A934F7993) |
-| [Linux](?key=STUDIO-D92C-4F22-909A-8B51A934F7993) |
+| [Windows](https://releases.cryptlex.com/v3/83365e15-34ab-49e4-b69f-479879c3eca3/samurai.product-win32.win32.x86_64_2020.12.24.zip?key=STUDIO-D92C-4F22-909A-8B51A934F7993)       | 
+| [Mac OS](https://releases.cryptlex.com/v3/83365e15-34ab-49e4-b69f-479879c3eca3/samurai.product-macosx.cocoa.x86_64_2020.12.24.zip?key=STUDIO-D92C-4F22-909A-8B51A934F7993) |
+| [Linux](https://releases.cryptlex.com/v3/83365e15-34ab-49e4-b69f-479879c3eca3/samurai.product-linux.gtk.x86_64_2020.12.24.zip?key=STUDIO-D92C-4F22-909A-8B51A934F7993) |
 
 Release Notes:
-+ No README preview
 + Prior JDK8/Java8 installation needed
++ No README preview available(but you can open in default editor)
 
