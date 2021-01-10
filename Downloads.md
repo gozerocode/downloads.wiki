@@ -27,3 +27,16 @@ _Earlier Releases_
 Release Notes:
 + README preview text-only mode, no pre-view
 + JDK bundled, Hence no prior JDK/Java installation needed
+
+***
+
+| Download links (v 2020.12.24) | 
+| ------------- |
+| [Windows](?key=STUDIO-D92C-4F22-909A-8B51A934F7993)       | 
+| [Mac OS](?key=STUDIO-D92C-4F22-909A-8B51A934F7993) |
+| [Linux](?key=STUDIO-D92C-4F22-909A-8B51A934F7993) |
+
+Release Notes:
++ No README preview
++ Prior JDK8/Java8 installation needed
+
